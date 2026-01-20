@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> NutriPlan </title>
+        <link rel="stylesheet" href="css/index.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+ </head>
+ <body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">N</div>
+            <div class="logo-text">
+                <h3>NutriPlan</h3>
+                <p>Your Wellness Journey</p>
+            </div>
+        </div>
+
+        <div class="menu-label">MAIN MENU</div>
+        
+        <a href="./meals.html" class="menu-item">
+            <i class="fas fa-utensils"></i>
+            <span>Meals & Recipes</span>
+        </a>
+        
+        <a href="./product.html" class="menu-item active">
+            <i class="fas fa-barcode"></i>
+            <span>Product Scanner</span>
+        </a>
+        
+        <a href="./food log.html" class="menu-item">
+            <i class="fas fa-clipboard-list"></i>
+            <span>Food Log</span>
+        </a>
+
+        <div class="user-profile">
+            <div class="user-avatar"></div>
+            <div class="user-info">
+                <h5>Youssef Amir</h5>
+                <p>Premium Member</p>
+            </div>
+            <i class="fas fa-chevron-down ms-auto"></i>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <div class="page-header">
+            <h1>Product Scanner</h1>
+            <p>Search packaged foods by name or barcode</p>
+        </div>
+
+        <!-- Scanner Card -->
+        <div class="scanner-card">
+            <h2>
+                <i class="fas fa-barcode"></i>
+                Product Search & Barcode Scanner
+            </h2>
+            <p>Search for packaged food products to view nutrition information</p>
+
+            <div class="row g-3 mb-3">
+                <div class="col-md-9">
+                    <input type="text" class="search-input" placeholder="Search by product name (e.g., Cheerios, Nutella, Coca-Cola...)">
+                </div>
+                <div class="col-md-3">
+                    <button class="btn-search w-100">Search</button>
+                </div>
+            </div>
+
+            <div class="divider">or</div>
+
+            <div class="row g-3">
+                <div class="col-md-9">
+                    <input type="text" class="search-input" placeholder="Enter barcode number (e.g., 7613034626844)">
+                </div>
+                <div class="col-md-3">
+                    <button class="btn-lookup w-100">
+                        <i class="fas fa-search"></i> Lookup
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Filter Section -->
+        <div class="filter-section">
+            <span class="filter-label">Filter by Nutri-Score:</span>
+            <span class="nutri-badge nutri-all">All</span>
+            <span class="nutri-badge nutri-a">A</span>
+            <span class="nutri-badge nutri-b">B</span>
+            <span class="nutri-badge nutri-c">C</span>
+            <span class="nutri-badge nutri-d">D</span>
+            <span class="nutri-badge nutri-e">E</span>
+        </div>
+
+        <!-- Category Section -->
+        <div class="category-section filter-section">
+            <h3>Browse by Category</h3>
+            <button class="category-btn cat-breakfast">
+                <i class="fas fa-bacon"></i> Breakfast Cereals
+            </button>
+            <button class="category-btn cat-beverages">
+                <i class="fas fa-glass-water"></i> Beverages
+            </button>
+            <button class="category-btn cat-snacks">
+                <i class="fas fa-cookie-bite"></i> Snacks
+            </button>
+            <button class="category-btn cat-dairy">
+                <i class="fas fa-cheese"></i> Dairy Products
+            </button>
+            <button class="category-btn cat-fruits">
+                <i class="fas fa-apple-alt"></i> Fruits
+            </button>
+            <button class="category-btn cat-vegetables">
+                <i class="fas fa-carrot"></i> Vegetables
+            </button>
+            <button class="category-btn cat-breads">
+                <i class="fas fa-bread-slice"></i> Breads
+            </button>
+            <button class="category-btn cat-meats">
+                <i class="fas fa-drumstick-bite"></i> Meats
+            </button>
+            <button class="category-btn cat-frozen">
+                <i class="fas fa-snowflake"></i> Frozen Food
+            </button>
+        </div>
+
+        <!-- Search Results Section -->
+        <div class="filter-section">
+            <p style="font-size: 14px; color: #666; margin-bottom: 15px;">Search for products to see results</p>
+            
+            <div class="empty-state">
+                <i class="fas fa-box-open"></i>
+                <h4>No products to display</h4>
+                <p>Search for a product or browse by category</p>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    </body>
+    </html>

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> NutriPlan </title>
+    <link rel="icon" href="Images/favicon.png"/>
+    <link rel="stylesheet" href="css/index.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    
+</head>
+<body>
+<!-- Sidebar -->
+    <div class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">N</div>
+            <div class="logo-text">
+                <h3>NutriPlan</h3>
+                <p>Your Wellness Journey</p>
+            </div>
+        </div>
+
+        <div class="menu-label">MAIN MENU</div>
+        
+        <a href="./meals.html" class="menu-item active">
+            <i class="fas fa-utensils"></i>
+            <span>Meals & Recipes</span>
+        </a>
+        
+        <a href="./product.html" class="menu-item">
+            <i class="fas fa-barcode"></i>
+            <span>Product Scanner</span>
+        </a>
+        
+        <a href="./food log.html" class="menu-item">
+            <i class="fas fa-clipboard-list"></i>
+            <span>Food Log</span>
+        </a>
+
+        <div class="user-profile">
+            <div class="user-avatar"></div>
+            <div class="user-info">
+                <h5>Youssef Amir</h5>
+                <p>Premium Member</p>
+            </div>
+            <i class="fas fa-chevron-down ms-auto"></i>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Header -->
+        <div class="header-section">
+            <h2>Meals & Recipes</h2>
+            <p>Discover delicious and nutritious recipes tailored for you</p>
+        </div>
+
+        <div class="content-area">
+            <!-- Search Box -->
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search recipes by name, ingredient, or cuisine...">
+            </div>
+
+            <!-- Cuisine Filters -->
+            <div class="cuisine-filters">
+                <button class="cuisine-btn active">All Cuisines</button>
+                <button class="cuisine-btn">Algerian</button>
+                <button class="cuisine-btn">American</button>
+                <button class="cuisine-btn">Argentinian</button>
+                <button class="cuisine-btn">Australian</button>
+                <button class="cuisine-btn">British</button>
+                <button class="cuisine-btn">Canadian</button>
+                <button class="cuisine-btn">Chinese</button>
+                <button class="cuisine-btn">Croatian</button>
+                <button class="cuisine-btn">Dutch</button>
+            </div>
+
+            <!-- Browse by Meal Type -->
+            <div class="section-header">
+                <div class="section-title">
+                    <h3>Browse by Meal Type</h3>
+                    <p>Find the perfect recipe for any time of day</p>
+                </div>
+                <a href="#" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
+            </div>
+
+            <div class="meal-type-grid">
+                <div class="meal-type-card RedCard" style="background-color: #ff000018; ;border-color: rgba(255, 0, 0, 0.438);" onclick='getMeals("Beef")'> 
+                    <div class="meal-icon" style="background: #ff0000;">
+                        <i class="fas fa-drumstick-bite" style="color: #ffffff;"></i>
+                    </div>
+                    <span>Beef</span>
+                </div>
+                <div class="meal-type-card" style="background-color: #ffa6022a; ;border-color: #ffa600be" onclick='getMeals("Chicken")'>
+                    <div class="meal-icon" style="background: #ffa502;">
+                        <i class="fas fa-egg" style="color: white;"></i>
+                    </div>
+                    <span>Chicken</span>
+                </div>
+                <div class="meal-type-card" style="background-color: #ff6b9c2f; ;border-color: #ff6b9cc7" onclick='getMeals("Dessert")'>
+                    <div class="meal-icon" style="background: #ff6b9d;">
+                        <i class="fas fa-ice-cream" style="color: white;"></i>
+                    </div>
+                    <span>Dessert</span>
+                </div>
+                <div class="meal-type-card" style="background-color: #ff9e433f; ;border-color: #ff9e43c5" onclick='getMeals("Lamb")'>
+                    <div class="meal-icon" style="background: #ff9f43;">
+                        <i class="fa-solid fa-bacon" style="color: white;"></i>
+                    </div>
+                    <span>Lamb</span>
+                </div>
+                <div class="meal-type-card" style="background-color: #5e27cd2d; ;border-color: #5e27cd9a" onclick='getMeals("Miscellaneous")'>
+                    <div class="meal-icon" style="background: #5f27cd;">
+                        <i class="fas fa-blender" style="color: white;"></i>
+                    </div>
+                    <span>Miscellaneous</span>
+                </div>
+                <div class="meal-type-card" style="background-color: #f9cb2428;; ;border-color: #f9cb24b6;" onclick='getMeals("Pasta")'>
+                    <div class="meal-icon" style="background: #f9ca24;">
+                        <i class="fas fa-bread-slice" style="color: white;"></i>
+                    </div>
+                    <span>Pasta</span>
+                </div>
+                <div class="meal-type-card" style="background-color: #ff000018; ;border-color: rgba(255, 0, 0, 0.438);" onclick='getMeals("Pork")'>
+                    <div class="meal-icon" style="background:#ff0000;">
+                        <i class="fas fa-bacon" style="color: white;"></i>
+                    </div>
+                    <span>Pork</span>
+                </div>
+                <div class="meal-type-card" style="background-color: #0abbe31e;; ;border-color: #0abde3;" onclick='getMeals("Seafood")'>
+                    <div class="meal-icon" style="background: #0abde3;">
+                        <i class="fas fa-fish" style="color: white;"></i>
+                    </div>
+                    <span>Seafood</span>
+                </div>
+                <div class="meal-type-card" style="background-color: #10ac8533; ;border-color: #10ac85c7;" onclick='getMeals("Side")'>
+                    <div class="meal-icon" style="background: #10ac84;">
+                        <i class="fa-solid fa-carrot" style="color: white;"></i>
+                    </div>
+                    <span>Side</span>
+                </div>
+                <div class="meal-type-card" style="background-color: #26de8231; ;border-color: #26de82c5;" onclick='getMeals("Starter")'>
+                    <div class="meal-icon" style="background: #26de81;">
+                        <i class="fas fa-seedling" style="color: white;"></i>
+                    </div>
+                    <span>Starter</span>
+                </div>
+                <div class="meal-type-card" style="background-color: #20bf6a36; ;border-color: #20bf6aaf;" onclick='getMeals("Vegan")'>
+                    <div class="meal-icon" style="background: #20bf6b;">
+                        <i class="fas fa-leaf" style="color: white;"></i>
+                    </div>
+                    <span>Vegan</span>
+                </div>
+                <div class="meal-type-card" style="background-color: #a4b3002d; ;border-color: #a4b300c5;" onclick='getMeals("Vegetarian")'>
+                    <div class="meal-icon" style="background: #a5b300;">
+                        <i class="fas fa-carrot" style="color: white;"></i>
+                    </div>
+                    <span>Vegetarian</span>
+                </div>
+            </div>
+            <div class="recipes-section">
+                <div class="recipes-header">
+                    <div class="recipes-info">
+                        <h3>All Recipes</h3>
+                        <p id="MealsNo"></p>
+                    </div>
+                    <div class="view-toggle">
+                        <button class="active"><i class="fas fa-th"></i></button>
+                        <button><i class="fas fa-list"></i></button>
+                    </div>
+                </div>
+
+                <div class="recipes-grid" id="recipes-gridJs">
+                    
+                </div>
+
+    
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <script src="./js/index.js"></script>
+    
+</body>
+</html>
